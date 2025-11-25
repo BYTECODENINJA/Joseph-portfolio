@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Electrolize&family=Rationale&display=swap');
 @import "tailwindcss";
 
 html,
@@ -7,6 +7,9 @@ body {
     width: 100dvw;
     overflow: hidden;
     height: 100dvh;
+    font-family: "Electrolize", sans-serif;
+    font-weight: 400;
+    font-style: normal;
     background-image: url("src/assets/Images/IRON MAN ARTWORK BY ARTIFLUX AI.jpg");
     background-size: cover;
     background-repeat: no-repeat;
@@ -59,4 +62,41 @@ ul {
         @apply text-sm cursor-pointer hover:underline
         transition-all;
     }
+}
+
+.small-screen {
+    display: none; /* Hidden by default on all screens */
+}
+
+@media (max-width: 767px) {
+    .small-screen {
+        display: block; /* Visible only on screens 767px wide or smaller */
+    }
+}
+
+.line-1{
+    position: absolute;
+    top: 50%;
+    width: 24em;
+    margin: 0 auto;
+    border-right: 2px solid rgba(255,255,255,.75);
+    font-size: 180%;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    transform: translateY(-50%);
+}
+
+/* Animation */
+.anim-typewriter{
+    animation: typewriter 10s steps(25) 4s infinite normal both,
+    blinkTextCursor 500ms steps(25) infinite normal;
+}
+@keyframes typewriter{
+    from{width: 0;}
+    to{width: 18em;}
+}
+@keyframes blinkTextCursor{
+    from{border-right-color: rgba(255,255,255,.75);}
+    to{border-right-color: transparent;}
 }

@@ -1,11 +1,12 @@
-import {Navbar, Welcome} from "./components/index.js";
+import {Navbar, Welcome, Dock} from "./components/index.js";
 
 
 const App = () => {
     return (
        <main>
            <Navbar />
-           <welcome />
+           <Welcome/>
+           <Dock/>
        </main>
     )
 }
